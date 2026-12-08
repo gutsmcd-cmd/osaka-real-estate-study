@@ -9,11 +9,11 @@ export default defineConfig({
       includeAssets: ['icons/*.png'],
       manifest: {
         id: '/osaka-takken/',
-        name: '大阪の宅建',
-        short_name: '大阪の宅建',
+        name: 'Osaka Real Estate Study',
+        short_name: 'Osaka Real Estate Study',
         description:
-          '大阪で部屋の案内や契約の読み方を学ぶ無料アプリ。広告なし・ログイン不要・オフライン対応。A free companion for learning real-estate work in Osaka. Not a license.',
-        lang: 'ja',
+          'A free companion for learning real-estate work in Osaka. Not a license.',
+        lang: 'en',
         theme_color: '#1A2332',
         background_color: '#F6F1EA',
         display: 'standalone',

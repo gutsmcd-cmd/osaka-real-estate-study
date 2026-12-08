@@ -32,7 +32,7 @@ interface State extends Persisted {
 
 function fresh(): Persisted {
   return {
-    lang: 'ja',
+    lang: 'en',
     read: [],
     answers: {},
     credited: [],
@@ -59,7 +59,7 @@ function sanitize(raw: unknown): Persisted {
     }
   }
   return {
-    lang: o.lang === 'en' ? 'en' : 'ja',
+    lang: o.lang === 'ja' ? 'ja' : 'en',
     read: Array.isArray(o.read) ? o.read.filter((id) => typeof id === 'string') : [],
     answers,
     credited: Array.isArray(o.credited) ? o.credited.filter((id) => typeof id === 'string') : [],
