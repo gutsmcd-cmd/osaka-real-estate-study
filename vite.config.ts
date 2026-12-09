@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/osaka-takken/',
+        id: '/osaka-real-estate-study/',
         name: 'Osaka Real Estate Study',
         short_name: 'Osaka Real Estate Study',
         description:
